@@ -1,9 +1,11 @@
-import { Image, ScrollView, StyleSheet, Text, View } from "react-native";
+import { useRouter } from "expo-router";
+import { Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 export default function HomeScreen() {
+  const router = useRouter();
+
   return (
     <ScrollView contentContainerStyle={styles.container}>
-      {/* Encabezado con Logo */}
       <Image
         source={require("../assets/images/logo.png")}
         style={styles.logo}
@@ -11,7 +13,6 @@ export default function HomeScreen() {
 
       <Text style={styles.title}>Federación Ecuatoriana de Fútbol</Text>
 
-      {/* Tarjeta de Información */}
       <View style={styles.card}>
         <Text style={styles.cardTitle}>Ficha Técnica</Text>
         
@@ -32,6 +33,13 @@ export default function HomeScreen() {
 
         <Text style={styles.sectionTitle}>🏆 Mundialistas:</Text>
         <Text style={styles.mundialesText}>2002 • 2006 • 2014 • 2022</Text>
+
+        <TouchableOpacity 
+          style={styles.ennerButton} 
+          onPress={() => router.replace("/enner")}
+        >
+          <Text style={styles.ennerButtonText}>🔍 El Debate: ¿Se ama o se odia a Enner?</Text>
+        </TouchableOpacity>
       </View>
 
       <Text style={styles.footer}>¡Orgullo Ecuatoriano! 💛💙❤️</Text>
@@ -39,7 +47,6 @@ export default function HomeScreen() {
   );
 }
 
-// ⚠️ ESTA ES LA PARTE QUE DEBE ESTAR COMPLETA PARA QUE SE QUITEN LAS LÍNEAS ROJAS:
 const styles = StyleSheet.create({
   container: {
     flexGrow: 1,
@@ -82,7 +89,7 @@ const styles = StyleSheet.create({
   },
   infoRow: {
     flexDirection: "row",
-    justifyContent: "space-between", // Aquí corregí un pequeño typo de la respuesta anterior
+    justifyContent: "space-between", 
     marginBottom: 12,
   },
   infoLabel: {
@@ -110,6 +117,18 @@ const styles = StyleSheet.create({
     color: "#444",
     fontWeight: "500",
     letterSpacing: 1,
+  },
+  ennerButton: {
+    backgroundColor: "#FFD100",
+    padding: 12,
+    borderRadius: 10,
+    marginTop: 20,
+    alignItems: "center",
+  },
+  ennerButtonText: {
+    color: "#0033A0",
+    fontWeight: "bold",
+    fontSize: 14,
   },
   footer: {
     marginTop: 40,

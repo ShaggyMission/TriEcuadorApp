@@ -6,7 +6,6 @@ export default function SplashScreen() {
   const router = useRouter();
 
   useEffect(() => {
-    // Redirige a la pantalla 'home' después de 3 segundos
     const timer = setTimeout(() => {
       router.replace("/home");
     }, 3000);
@@ -16,7 +15,6 @@ export default function SplashScreen() {
 
   return (
     <View style={styles.container}>
-      {/* Logo de la FEF */}
       <Image
         source={require("../assets/images/logo.png")}
         style={styles.logo}
@@ -25,7 +23,6 @@ export default function SplashScreen() {
       <Text style={styles.title}>Selección Ecuatoriana</Text>
       <Text style={styles.subtitle}>¡La Tri de mi corazón! 🇪🇨</Text>
       
-      {/* Indicador de carga animado debajo del texto */}
       <ActivityIndicator size="large" color="#0033A0" style={{ marginTop: 30 }} />
     </View>
   );
@@ -34,7 +31,7 @@ export default function SplashScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#FFD100", // Amarillo FEF
+    backgroundColor: "#FFD100",
     justifyContent: "center",
     alignItems: "center",
     padding: 20,
@@ -47,14 +44,14 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 30,
     fontWeight: "bold",
-    color: "#0033A0", // Azul FEF
+    color: "#0033A0", 
     marginTop: 25,
     textAlign: "center",
   },
   subtitle: {
     fontSize: 20,
     fontWeight: "600",
-    color: "#D52B1E", // Rojo FEF
+    color: "#D52B1E",
     marginTop: 10,
   },
 });
