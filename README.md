@@ -1,50 +1,21 @@
-# Welcome to your Expo app 👋
+# TriEcuadorApp ⚽🇪🇨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Orientación del Proyecto
+Esta aplicación móvil está orientada a mostrar información básica y estilizada de la Selección Ecuatoriana de Fútbol ("La Tri"). Está diseñada como un proyecto educativo y práctico para comprender la estructura moderna de desarrollo móvil híbrido, enfocándose en la identidad visual de Ecuador (Amarillo, Azul y Rojo) mediante una interfaz limpia, atractiva y fácil de explicar.
 
-## Get started
+---
 
-1. Install dependencies
+## Tecnologías y Herramientas Utilizadas
 
-   ```bash
-   npm install
-   ```
+Para la construcción de esta aplicación se utilizaron las siguientes tecnologías y conceptos clave de desarrollo móvil:
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+* **React Native con Expo Go (SDK 51+):** Plataforma para el desarrollo de la aplicación permitiendo la visualización en tiempo real en un dispositivo físico.
+* **TypeScript:** Lenguaje de programación tipado para garantizar un código limpio y libre de errores en los componentes.
+* **Expo Router (File-based Routing):** Sistema de navegación basado en archivos dentro de la carpeta `app/`, estructurado mediante un contenedor de pila (`Stack`) que gestiona el flujo entre pantallas de forma nativa.
+* **Componentes Fundamentales de React Native:**
+  * `View`: Contenedor base para estructurar los bloques de la interfaz.
+  * `Text`: Renderizado de títulos, fichas técnicas y etiquetas informativas.
+  * `Image`: Despliegue de recursos visuales locales (como el escudo oficial de la FEF).
+  * `ScrollView`: Implementación de desplazamiento vertical responsivo para la pantalla principal.
+  * `ActivityIndicator`: Componente nativo de carga animada dentro de la pantalla de bienvenida.
+* **Diseño y Estilos (`StyleSheet`):** Uso de Flexbox (`flexDirection`, `justifyContent`, `alignItems`) junto con propiedades de sombreado (`elevation`, `shadowColor`) para construir una tarjeta de información moderna y adaptable a pantallas de diversos tamaños.
